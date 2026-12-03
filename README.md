@@ -1,4 +1,6 @@
 Topics Covered
+
+
 Prerequisites & Infrastructure Setup – Mac, Xcode, and Command Line Tools.
 Swift Fundamentals – Introduction, features, syntax, and variables.
 Operators & Expressions – Arithmetic, logical, comparison, and other operators.
