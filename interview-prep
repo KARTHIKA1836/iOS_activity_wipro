@@ -22,3 +22,23 @@ Q4. Is Swift compiled or interpreted?
 Swift is primarily a compiled language. It uses the LLVM compiler infrastructure to compile Swift code into machine code.
 Q5. Is Swift an object-oriented programming language?
 Yes. Swift supports OOP concepts such as encapsulation, inheritance, and polymorphism. It also supports protocol-oriented programming.
+Variables and Constants
+Q6. What is the difference between var and let?
+    var                        let
+Declares a variable   Declares a constant
+Value can be changed  Cannot be reassigned
+Mutable                Immutable
+Example:
+
+var name = "Karthika"
+name = "Karthi"
+
+let age = 21
+// age = 22 // Error
+
+Q7. What is type inference in Swift?
+Type inference means Swift automatically identifies the data type based on the assigned value.
+
+var age = 21       // Int
+var name = "Swift" // String
+var price = 99.5   // Double
