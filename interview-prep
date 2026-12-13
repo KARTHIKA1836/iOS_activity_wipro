@@ -42,3 +42,9 @@ Type inference means Swift automatically identifies the data type based on the a
 var age = 21       // Int
 var name = "Swift" // String
 var price = 99.5   // Double
+Q8. What is type safety?
+Swift is a type-safe language. It ensures that variables are used with their appropriate data types and prevents incompatible type operations.
+var number: Int = 10
+// number = "Hello" // Error
+
+
