@@ -1,4 +1,4 @@
-// (a) Custom filter function without using built-in .filter
+
 func myFilter(_ items: [Int], _ predicate: (Int) -> Bool) -> [Int] {
     var result: [Int] = []
     for item in items {
@@ -8,23 +8,18 @@ func myFilter(_ items: [Int], _ predicate: (Int) -> Bool) -> [Int] {
     }
     return result
 }
-
-// (b) Function that applies a transformation function twice: f(f(value))
 func applyTwice(_ value: Int, _ f: (Int) -> Int) -> Int {
     let firstPass = f(value)
     return f(firstPass)
 }
 
-// (c) Button class storing @escaping tap handler closures
 class Button {
     private var handlers: [() -> Void] = []
     
-    // Closure must be @escaping because it is stored in an array to run later
     func onTap(_ handler: @escaping () -> Void) {
         handlers.append(handler)
     }
     
-    // Executes every stored tap handler in order
     func tap() {
         for handler in handlers {
             handler()
