@@ -47,4 +47,19 @@ Swift is a type-safe language. It ensures that variables are used with their app
 var number: Int = 10
 // number = "Hello" // Error
 
+Q9. What are the basic data types in Swift?
+Data type	Example
+Int	let age = 21
+Float	let x: Float = 10.5
+Double	let price = 99.99
+String	"let name = ""Swift"""
+Character	"let ch: Character = ""A"""
+Bool	let isActive = true
+3. Control Flow
+Q10. What are conditional statements in Swift?
 
+Conditional statements execute code based on conditions.
+- if
+- if-else
+- else-if
+- switch
