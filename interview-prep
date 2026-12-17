@@ -63,3 +63,15 @@ Conditional statements execute code based on conditions.
 - if-else
 - else-if
 - switch
+
+Q11. What is the difference between if-else and switch?
+if-else switch
+Checks conditions Matches cases
+Supports complex Boolean conditions Supports multiple patterns
+Can handle ranges Supports ranges too
+Q12. What are loops in Swift?
+Loops execute a block of code repeatedly.
+Three major loops:
+for-in
+while
+repeat-while
