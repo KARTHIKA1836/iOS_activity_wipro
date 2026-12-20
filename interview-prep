@@ -78,3 +78,7 @@ repeat-while
 for i in 1...5 {
     print(i)
 }
+
+Q13. Difference between while and repeat-while?
+while: Checks the condition before execution.
+repeat-while: Executes the block at least once before checking the condition.
