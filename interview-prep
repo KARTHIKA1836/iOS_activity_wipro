@@ -57,13 +57,11 @@ Character	"let ch: Character = ""A"""
 Bool	let isActive = true
 3. Control Flow
 Q10. What are conditional statements in Swift?
-
 Conditional statements execute code based on conditions.
 - if
 - if-else
 - else-if
 - switch
-
 Q11. What is the difference between if-else and switch?
 if-else switch
 Checks conditions Matches cases
