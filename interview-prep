@@ -7,8 +7,10 @@ macOS
 watchOS
 tvOS
 visionOS
+
 Q2. Who developed Swift?
 Chris Lattner and the Apple development team initially developed Swift.
+
 Q3. What are the features of Swift?
 Easy to read and write.
 Type-safe programming language.
@@ -18,11 +20,14 @@ Supports optionals.
 Fast performance.
 Memory management.
 Open-source.
+
 Q4. Is Swift compiled or interpreted?
 Swift is primarily a compiled language. It uses the LLVM compiler infrastructure to compile Swift code into machine code.
+
 Q5. Is Swift an object-oriented programming language?
 Yes. Swift supports OOP concepts such as encapsulation, inheritance, and polymorphism. It also supports protocol-oriented programming.
 Variables and Constants
+
 Q6. What is the difference between var and let?
     var                        let
 Declares a variable   Declares a constant
