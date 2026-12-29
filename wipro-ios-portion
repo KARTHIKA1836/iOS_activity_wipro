@@ -1,1 +1,196 @@
 
+Wipro iOS Developer – Interview Preparation
+
+🎯 Objective
+
+To prepare for the Wipro iOS Development role by covering Swift programming, iOS fundamentals, SwiftUI, UIKit, OOP concepts, DSA, SQL, and technical interview questions.
+
+📚 Preparation Syllabus
+
+1. Swift Programming
+
+- Introduction to Swift and its features
+- Variables, Constants and Data Types
+- Type Inference and Type Conversion
+- Operators and Control Statements
+- Loops and Functions
+- Strings and Tuples
+- Arrays, Sets and Dictionaries
+- Optionals and Optional Binding
+- Closures
+- Higher-Order Functions (map, filter, reduce, sorted, compactMap)
+- Enumerations
+- Structures and Classes
+- Properties and Methods
+- Extensions and Protocols
+- Error Handling
+- Generics
+- Automatic Reference Counting (ARC)
+
+2. Object-Oriented Programming (OOP)
+
+- Classes and Objects
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Method Overloading and Overriding
+- Constructors and Initializers
+- Access Modifiers
+- Protocols vs Inheritance
+- Class vs Structure
+- Value Types vs Reference Types
+
+3. iOS Development Fundamentals
+
+- Introduction to iOS Development
+- iOS Architecture
+- Xcode IDE
+- UIKit Framework
+- UIView and UIViewController
+- Application Lifecycle
+- Storyboards and XIB
+- Auto Layout
+- Navigation Controller and Tab Bar
+- User Interaction and Event Handling
+- UserDefaults
+- Core Data
+- App Permissions
+
+4. SwiftUI Framework
+
+- Introduction to SwiftUI
+- Declarative UI Programming
+- Views and ViewModifiers
+- VStack, HStack and ZStack
+- Text, Image and Button
+- TextField and SecureField
+- List and ScrollView
+- NavigationStack
+- State Management
+- @State and @Binding
+- @ObservedObject and @StateObject
+- @Environment and @EnvironmentObject
+- @Published and Observable
+- Reusable Components
+- Dark Mode and Responsive UI
+
+5. Advanced iOS Development
+
+- MVC and MVVM Architecture
+- REST API Integration
+- URLSession
+- JSON Parsing
+- Codable and Decodable
+- Asynchronous Programming
+- Async/Await
+- Grand Central Dispatch (GCD)
+- Multithreading
+- Dependency Injection
+- Data Persistence
+- Authentication
+- Debugging
+- Unit Testing and XCTest
+- Memory Management
+
+6. Data Structures and Algorithms
+
+- Arrays and Strings
+- HashMap and HashSet
+- Two Pointer Technique
+- Sliding Window
+- Sorting Algorithms
+- Binary Search
+- Recursion
+- Stack and Queue
+- Linked List
+- Basic Dynamic Programming
+- Time and Space Complexity
+
+Practice Problems:
+
+- Two Sum
+- Valid Palindrome
+- Maximum Subarray
+- Best Time to Buy and Sell Stock
+- Contains Duplicate
+- Valid Anagram
+- Move Zeroes
+- Merge Sorted Array
+- Binary Search
+- Longest Substring Without Repeating Characters
+
+7. Database Management and SQL
+
+- DBMS Fundamentals
+- Primary Key and Foreign Key
+- SQL Commands
+- Joins
+- Aggregate Functions
+- GROUP BY and HAVING
+- Subqueries
+- Constraints
+- Normalization
+- Views and Indexes
+
+8. iOS Technical Interview Topics
+
+- MVC vs MVVM
+- Delegate and Protocol
+- NotificationCenter
+- Application Lifecycle
+- ARC and Memory Leaks
+- Strong, Weak and Unowned References
+- Main Thread vs Background Thread
+- GCD
+- Push Notifications
+- Core Data
+- Keychain
+- Debugging and Performance Optimization
+- XCTest
+
+9. Project Preparation
+
+- Project Overview and Objective
+- Problem Statement
+- Technology Stack
+- Application Architecture
+- UI Design and Implementation
+- API Integration
+- Database Management
+- Error Handling
+- Testing and Debugging
+- Challenges and Solutions
+- Future Enhancements
+
+🛠️ Tools and Technologies
+
+- Swift
+- SwiftUI
+- UIKit
+- Xcode
+- Git and GitHub
+- REST APIs
+- SQL
+- Core Data
+
+🎯 Preparation Goals
+
+1. Strengthen Swift programming fundamentals.
+2. Understand core iOS development concepts.
+3. Build practical knowledge of SwiftUI and UIKit.
+4. Improve problem-solving and coding skills.
+5. Prepare for technical and HR interviews.
+6. Develop confidence in explaining projects and technical concepts.
+
+📌 Daily Practice
+
+- Learn one new technical concept.
+- Write and execute Swift programs.
+- Solve at least one DSA problem.
+- Revise previous interview questions.
+- Maintain notes and update learning progress.
+
+🚀 Final Goal
+
+To become technically confident and interview-ready for the Wipro iOS Developer role through consistent learning, coding practice, and practical iOS development.
