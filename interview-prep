@@ -90,3 +90,11 @@ for i in 1...5 {
 Q13. Difference between while and repeat-while?
 while: Checks the condition before execution.
 repeat-while: Executes the block at least once before checking the condition.
+
+Part 5: Advanced Swift
+28. What is a protocol in Swift?
+A protocol defines a blueprint of methods, properties and other requirements that conforming types must implement.
+29. What is an extension in Swift?
+An extension adds new functionality to an existing class, structure, enumeration or protocol without modifying its original source code.
+30. What are generics in Swift?
+Generics allow us to write reusable and type-safe code that works with different data types.
